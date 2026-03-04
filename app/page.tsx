@@ -1,3 +1,5 @@
+export const revalidate = 3600;
+
 import Nav from "./components/nav";
 import Hero from "./components/hero";
 import Mockup from "./components/mockup";
